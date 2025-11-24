@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Jake Diekman
+<h1 align="center"> 👋 Hey, I'm Jake Diekman </h1>
 
 I’m a full-stack engineer who loves building clean, fast, and scalable digital experiences.  
 My work blends modern frontend engineering with reliable backend architecture — from SaaS apps and MVPs to custom e-commerce solutions.
