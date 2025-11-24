@@ -15,17 +15,17 @@ My work blends modern frontend engineering with reliable backend architecture �
 ---
 
 ## 🛠 Tech Stack
-**Frontend:**  
-React • Next.js • Vue • Angular • TailwindCSS • TypeScript  
+- **Frontend:**  
+    React • Next.js • Vue • Angular • TailwindCSS • TypeScript  
 
-**Backend:**  
-Node.js • Nest.js • Go • Python • REST • GraphQL  
+- **Backend:**  
+    Node.js • Nest.js • Go • Python • REST • GraphQL  
 
-**Infra:**  
-AWS • Serverless • Docker • Cloudflare • CI/CD  
+- **Infra:**  
+    AWS • Serverless • Docker • Cloudflare • CI/CD  
 
-**Databases:**  
-MySQL • PostgreSQL • MongoDB • Redis  
+- **Databases:**  
+    MySQL • PostgreSQL • MongoDB • Redis  
 
 ---
 
